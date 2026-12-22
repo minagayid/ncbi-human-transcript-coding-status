@@ -1,5 +1,7 @@
 # Human transcript coding-status ML study
 
+[Open the study](#open-and-run) · [Inspect the evaluation](#leakage-aware-evaluation) · [Review study limits](#limits-and-source-handling)
+
 A reproducible baseline study of one narrow question:
 
 > Can simple nucleotide sequence features distinguish human RefSeq transcripts labeled by accession prefix as protein-coding (`NM_`) versus non-coding (`NR_`)?
